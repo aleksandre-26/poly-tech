@@ -1,0 +1,14 @@
+POLY TECH — FINAL REVIEW / QA
+2026-12-01
+
+PASS: 6 HTML files; each has header, main, footer and one h1. IDs unique per page.
+PASS: 224 relative HTML references (href/src/action) including fragment IDs exist.
+PASS: 57 img elements have alt (decorative logo/icon images have empty alt by design).
+PASS: 3 CSS media queries; Flexbox and Grid present; hover and keyboard focus styles present.
+PASS: 42 layout combinations (6 pages x 7 widths: 320, 375, 520, 768, 900, 1024, 1440), no horizontal overflow.
+PASS: mobile menu open/close at 320px.
+PASS: contact form rejects empty and invalid email, accepts valid demo inputs; home newsletter rejects empty and accepts valid demo email.
+PASS: setup-assets.py and download-photos.py compile.
+CONTRAST: dark overlay added to the three image backgrounds; placeholder text darkened. Calculated representative solid pairs: main text/background 12.98:1; muted text/background 6.44:1; muted text/white 9.17:1; hover text/background 5.01:1; footer text/background 13.00:1; placeholder/field background 6.36:1; black/accent 13.47:1; white/dark hover 8.50:1. Full rendered audit still required after installing assets.
+
+LIMITATIONS: Chromium direct navigation blocked by environment (ERR_BLOCKED_BY_ADMINISTRATOR). Browser layout and form tests used actual HTML/CSS inlined into test page, local SVG images embedded, remote product photographs replaced by dimension placeholders for testing only; fallback system fonts used. Real photo loading, real font rendering, actual cross-page clicks and submission navigation are not verified. No photograph or second font binary is bundled; run setup-assets.py with internet and repeat tests. The eight cart states passed in a previous version, not reverified in this final run. GitHub Pages publication and instructor approval have not been performed. Review is AI-assisted; student must run their own CRAFT review and understand changes.

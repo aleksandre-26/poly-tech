@@ -1,0 +1,563 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="POLY TECH — premium technology store concept." name="description" />
+    <title>Home | POLY TECH</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="assets/icons/logo.svg" rel="icon" type="image/svg+xml" />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header — Flexbox და ბურგერ მენიუ -->
+    <a class="skip-link" href="#main"> Skip to content </a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          <img alt="" src="assets/icons/logo.svg" />
+          POLY
+          <span> TECH </span>
+        </a>
+        <input
+          aria-label="Toggle navigation"
+          class="menu-toggle"
+          id="menu-toggle"
+          type="checkbox"
+        />
+        <label class="menu-label" for="menu-toggle">
+          <span aria-hidden="true"> ☰ </span>
+        </label>
+        <nav aria-label="Main navigation" class="main-nav">
+          <ul class="nav-list">
+            <li>
+              <a aria-current="page" href="index.html"> Home </a>
+            </li>
+            <li>
+              <a href="products.html"> Shop </a>
+            </li>
+            <li>
+              <a href="product.html"> Product </a>
+            </li>
+            <li>
+              <a href="about.html"> About </a>
+            </li>
+            <li>
+              <a href="contact.html"> Contact </a>
+            </li>
+            <li>
+              <a href="cart.html"> Cart </a>
+            </li>
+          </ul>
+        </nav>
+        <a class="btn btn-dark header-cta" href="products.html"> Explore shop ↗ </a>
+      </div>
+    </header>
+    <main id="main">
+      <!-- Hero — ტექსტი და მთავარი პროდუქტი Flexbox-ით -->
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">01 / The next generation</p>
+            <h1>
+              TECHNOLOGY
+              <br />
+              WITHOUT
+              <br />
+              LIMITS.
+            </h1>
+            <p>Discover premium devices made for the way you live, work and play.</p>
+            <a class="btn btn-light" href="products.html">
+              <span aria-hidden="true" class="arrow"> ↗ </span>
+              Explore the shop
+            </a>
+          </div>
+          <div class="hero-product">
+            <img
+              alt="Sony WH-1000XM5 — Black"
+              referrerpolicy="no-referrer"
+              src="https://www.sony.com/is/image/gwtprod/6145c1d32e6ac8e63a46c912dc33c5bb?fmt=png-alpha&amp;hei=515&amp;trf=trim&amp;wid=515"
+            />
+            <a class="hero-product-label" href="product.html#studio-pro">
+              <span>
+                <small> FEATURED / AUDIO </small>
+                <strong> Sony WH-1000XM5 </strong>
+              </span>
+              <span> $299 ↗ </span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <div class="benefit-strip">
+        <div class="container benefit-inner">
+          <span> ✳   Designed for everyday life </span>
+          <span> ◇   Curated technology </span>
+          <span> ↗   Explore the collection </span>
+        </div>
+      </div>
+      <!-- კატეგორიები და პროდუქტები Grid-ით -->
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">02 / Find your tech</p>
+              <h2>Shop by category</h2>
+            </div>
+            <a class="text-link" href="products.html"> View all products ↗ </a>
+          </div>
+          <div class="category-grid">
+            <a class="category-card" href="products.html#smartphones">
+              <img
+                alt="iPhone 15 — Black"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                src="assets/images/phone-one.webp"
+              />
+              <span>
+                Smartphones
+                <span aria-hidden="true"> ↗ </span>
+              </span>
+            </a>
+            <a class="category-card" href="products.html#audio">
+              <img
+                alt="Sony WH-1000XM5 — Black"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                src="https://www.sony.com/is/image/gwtprod/6145c1d32e6ac8e63a46c912dc33c5bb?fmt=png-alpha&amp;hei=515&amp;trf=trim&amp;wid=515"
+              />
+              <span>
+                Audio
+                <span aria-hidden="true"> ↗ </span>
+              </span>
+            </a>
+            <a class="category-card" href="products.html#wearables">
+              <img
+                alt="Apple Watch SE — Silver"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                src="assets/images/watch-air.jpg"
+              />
+              <span>
+                Wearables
+                <span aria-hidden="true"> ↗ </span>
+              </span>
+            </a>
+            <a class="category-card" href="products.html#laptops">
+              <img
+                alt="MacBook Air M3 — Silver"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                src="assets/images/book-slim.jpg"
+              />
+              <span>
+                Laptops
+                <span aria-hidden="true"> ↗ </span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="section white-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">03 / The essentials</p>
+              <h2>Best sellers</h2>
+            </div>
+            <p>Our featured picks for sound, productivity and life on the move.</p>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <a
+                aria-label="View Sony WH-1000XM5"
+                class="product-picture"
+                href="product.html#studio-pro"
+              >
+                <img
+                  alt="Sony WH-1000XM5 — Black"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  src="https://www.sony.com/is/image/gwtprod/6145c1d32e6ac8e63a46c912dc33c5bb?fmt=png-alpha&amp;hei=515&amp;trf=trim&amp;wid=515"
+                />
+                <span class="product-tag"> Featured </span>
+              </a>
+              <div class="product-info">
+                <p class="small">Wireless headphones / Black</p>
+                <h3>
+                  <a href="product.html#studio-pro"> Sony WH-1000XM5 </a>
+                </h3>
+                <div class="product-bottom">
+                  <strong> $299.00 </strong>
+                  <a
+                    aria-label="View Sony WH-1000XM5 details"
+                    class="round-link"
+                    href="product.html#studio-pro"
+                  >
+                    ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <a aria-label="View iPhone 15" class="product-picture" href="product.html#phone-one">
+                <img
+                  alt="iPhone 15 — Black"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  src="assets/images/phone-one.webp"
+                />
+                <span class="product-tag"> Popular </span>
+              </a>
+              <div class="product-info">
+                <p class="small">Smartphone / Black</p>
+                <h3>
+                  <a href="product.html#phone-one"> iPhone 15 </a>
+                </h3>
+                <div class="product-bottom">
+                  <strong> $799.00 </strong>
+                  <a
+                    aria-label="View iPhone 15 details"
+                    class="round-link"
+                    href="product.html#phone-one"
+                  >
+                    ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <a
+                aria-label="View Apple Watch SE"
+                class="product-picture"
+                href="product.html#watch-air"
+              >
+                <img
+                  alt="Apple Watch SE — Silver"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  src="assets/images/watch-air.jpg"
+                />
+                <span class="product-tag"> Essential </span>
+              </a>
+              <div class="product-info">
+                <p class="small">Smartwatch / Silver</p>
+                <h3>
+                  <a href="product.html#watch-air"> Apple Watch SE </a>
+                </h3>
+                <div class="product-bottom">
+                  <strong> $179.00 </strong>
+                  <a
+                    aria-label="View Apple Watch SE details"
+                    class="round-link"
+                    href="product.html#watch-air"
+                  >
+                    ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <a
+                aria-label="View MacBook Air M3"
+                class="product-picture"
+                href="product.html#book-slim"
+              >
+                <img
+                  alt="MacBook Air M3 — Silver"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  src="assets/images/book-slim.jpg"
+                />
+                <span class="product-tag"> New </span>
+              </a>
+              <div class="product-info">
+                <p class="small">Laptop / Silver</p>
+                <h3>
+                  <a href="product.html#book-slim"> MacBook Air M3 </a>
+                </h3>
+                <div class="product-bottom">
+                  <strong> $1,099.00 </strong>
+                  <a
+                    aria-label="View MacBook Air M3 details"
+                    class="round-link"
+                    href="product.html#book-slim"
+                  >
+                    ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="offer">
+            <div class="offer-copy">
+              <p class="eyebrow">04 / Less noise. More you.</p>
+              <h2>Sound that moves with you.</h2>
+              <p>
+                Meet AirPods Pro 2. A compact design and effortless listening, wherever your day
+                takes you.
+              </p>
+              <a class="btn btn-light" href="product.html#buds-mini"> Discover AirPods Pro 2 ↗ </a>
+            </div>
+            <img
+              alt="AirPods Pro 2 — White"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              src="assets/images/buds-mini.jpg"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="section white-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">05 / Just landed</p>
+              <h2>New arrivals</h2>
+            </div>
+            <a class="text-link" href="products.html"> Explore all ↗ </a>
+          </div>
+          <div class="product-grid">
+            <article class="product-card">
+              <a
+                aria-label="View AirPods Pro 2"
+                class="product-picture"
+                href="product.html#buds-mini"
+              >
+                <img
+                  alt="AirPods Pro 2 — White"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  src="assets/images/buds-mini.jpg"
+                />
+                <span class="product-tag"> New </span>
+              </a>
+              <div class="product-info">
+                <p class="small">Wireless earbuds / White</p>
+                <h3>
+                  <a href="product.html#buds-mini"> AirPods Pro 2 </a>
+                </h3>
+                <div class="product-bottom">
+                  <strong> $129.00 </strong>
+                  <a
+                    aria-label="View AirPods Pro 2 details"
+                    class="round-link"
+                    href="product.html#buds-mini"
+                  >
+                    ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <a
+                aria-label="View iPhone 15 Pro"
+                class="product-picture"
+                href="product.html#phone-plus"
+              >
+                <img
+                  alt="iPhone 15 Pro — Natural Titanium"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  src="assets/images/phone-plus.jpg"
+                />
+                <span class="product-tag"> New </span>
+              </a>
+              <div class="product-info">
+                <p class="small">Smartphone / Natural Titanium</p>
+                <h3>
+                  <a href="product.html#phone-plus"> iPhone 15 Pro </a>
+                </h3>
+                <div class="product-bottom">
+                  <strong> $999.00 </strong>
+                  <a
+                    aria-label="View iPhone 15 Pro details"
+                    class="round-link"
+                    href="product.html#phone-plus"
+                  >
+                    ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <a
+                aria-label="View Apple Watch Ultra 2"
+                class="product-picture"
+                href="product.html#watch-pro"
+              >
+                <img
+                  alt="Apple Watch Ultra 2 — Black Titanium"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  src="assets/images/watch-pro.jpg"
+                />
+                <span class="product-tag"> New </span>
+              </a>
+              <div class="product-info">
+                <p class="small">Smartwatch / Black Titanium</p>
+                <h3>
+                  <a href="product.html#watch-pro"> Apple Watch Ultra 2 </a>
+                </h3>
+                <div class="product-bottom">
+                  <strong> $249.00 </strong>
+                  <a
+                    aria-label="View Apple Watch Ultra 2 details"
+                    class="round-link"
+                    href="product.html#watch-pro"
+                  >
+                    ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <a
+                aria-label="View MacBook Pro M3"
+                class="product-picture"
+                href="product.html#book-pro"
+              >
+                <img
+                  alt="MacMacBook Pro M3 M3 — Space Black"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  src="assets/images/book-pro.png"
+                />
+                <span class="product-tag"> New </span>
+              </a>
+              <div class="product-info">
+                <p class="small">Laptop / Space Black</p>
+                <h3>
+                  <a href="product.html#book-pro"> MacBook Pro M3 </a>
+                </h3>
+                <div class="product-bottom">
+                  <strong> $1,499.00 </strong>
+                  <a
+                    aria-label="View MacBook Pro M3 details"
+                    class="round-link"
+                    href="product.html#book-pro"
+                  >
+                    ↗
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">06 / The POLY difference</p>
+              <h2>Why POLY TECH?</h2>
+            </div>
+          </div>
+          <div class="story-grid">
+            <article class="story-card">
+              <p class="eyebrow">01 / Quality</p>
+              <h3>Curated essentials.</h3>
+              <p>Carefully chosen devices, with a focus on simplicity and design.</p>
+            </article>
+            <article class="story-card">
+              <p class="eyebrow">02 / Clarity</p>
+              <h3>Easy to explore.</h3>
+              <p>Discover products by category and compare their features.</p>
+            </article>
+            <article class="story-card">
+              <p class="eyebrow">03 / Support</p>
+              <h3>Here to help.</h3>
+              <p>Have a question? Explore our contact page.</p>
+              <a class="text-link" href="contact.html"> Get in touch ↗ </a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section dark-section">
+        <div class="container cta">
+          <div>
+            <p class="eyebrow">07 / Stay connected</p>
+            <h2>Find your next favorite device.</h2>
+          </div>
+          <form action="contact.html#newsletter-message" class="newsletter-inline" method="get">
+            <label for="home-email"> Email address (demo) </label>
+            <div class="newsletter-row">
+              <input id="home-email" placeholder="name@example.com" required="" type="email" />
+              <button class="btn btn-light" type="submit">Subscribe ↗</button>
+            </div>
+            <p class="small">Demo only. No subscription is created.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <!-- საერთო Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="logo footer-logo" href="index.html">
+              <img alt="" src="assets/icons/logo.svg" />
+              POLY
+              <span> TECH </span>
+            </a>
+            <p>Thoughtfully designed technology for your everyday life.</p>
+          </div>
+          <div>
+            <h2 class="footer-title">Explore</h2>
+            <ul class="footer-links">
+              <li>
+                <a href="index.html"> Home </a>
+              </li>
+              <li>
+                <a href="products.html"> Shop </a>
+              </li>
+              <li>
+                <a href="product.html"> Product </a>
+              </li>
+              <li>
+                <a href="about.html"> About </a>
+              </li>
+              <li>
+                <a href="contact.html"> Contact </a>
+              </li>
+              <li>
+                <a href="cart.html"> Cart </a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">Contact</h2>
+            <address>
+              <span> Tbilisi, Georgia (concept store) </span>
+              <a href="mailto:hello@polytech.example"> hello@polytech.example </a>
+              <a href="contact.html"> Contact form </a>
+            </address>
+          </div>
+          <div>
+            <h2 class="footer-title">Social platforms</h2>
+            <div class="socials">
+              <a aria-label="Instagram platform" href="https://www.instagram.com/"> IG </a>
+              <a aria-label="YouTube platform" href="https://www.youtube.com/">
+                <img alt="" src="assets/icons/youtube.svg" />
+              </a>
+            </div>
+            <p class="small">Example social links</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span> © 2026 POLY TECH </span>
+          <span> Educational store concept · Demo prices · No real orders </span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

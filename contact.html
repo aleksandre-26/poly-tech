@@ -1,0 +1,207 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="POLY TECH — premium technology store concept." name="description" />
+    <title>Contact | POLY TECH</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="assets/icons/logo.svg" rel="icon" type="image/svg+xml" />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header — Flexbox და ბურგერ მენიუ -->
+    <a class="skip-link" href="#main"> Skip to content </a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          <img alt="" src="assets/icons/logo.svg" />
+          POLY
+          <span> TECH </span>
+        </a>
+        <input
+          aria-label="Toggle navigation"
+          class="menu-toggle"
+          id="menu-toggle"
+          type="checkbox"
+        />
+        <label class="menu-label" for="menu-toggle">
+          <span aria-hidden="true"> ☰ </span>
+        </label>
+        <nav aria-label="Main navigation" class="main-nav">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html"> Home </a>
+            </li>
+            <li>
+              <a href="products.html"> Shop </a>
+            </li>
+            <li>
+              <a href="product.html"> Product </a>
+            </li>
+            <li>
+              <a href="about.html"> About </a>
+            </li>
+            <li>
+              <a aria-current="page" href="contact.html"> Contact </a>
+            </li>
+            <li>
+              <a href="cart.html"> Cart </a>
+            </li>
+          </ul>
+        </nav>
+        <a class="btn btn-dark header-cta" href="products.html"> Explore shop ↗ </a>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">05 / Contact</p>
+          <h1>Let’s talk tech.</h1>
+          <p>Questions about the concept or its products? Try the demonstration form below.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container contact-layout">
+          <div class="contact-info">
+            <p class="eyebrow">Contact details</p>
+            <h2>We're here to help.</h2>
+            <address>
+              <span> Tbilisi, Georgia (concept location) </span>
+              <a href="mailto:hello@polytech.example"> hello@polytech.example </a>
+            </address>
+            <p>
+              This is a student project. Do not enter real personal information. The form validates
+              in your browser but does not send anything.
+            </p>
+          </div>
+          <form action="contact.html#form-message" class="contact-form" method="get">
+            <h2>Send a demo message</h2>
+            <div class="form-row">
+              <div class="field">
+                <label for="name"> Name </label>
+                <input id="name" minlength="2" placeholder="Demo name" required="" type="text" />
+              </div>
+              <div class="field">
+                <label for="email"> Email </label>
+                <input id="email" placeholder="name@example.com" required="" type="email" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="topic"> Topic </label>
+              <select id="topic" required="">
+                <option value="">Choose a topic</option>
+                <option value="product">Product question</option>
+                <option value="delivery">Delivery question</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message"> Message </label>
+              <textarea
+                id="message"
+                minlength="10"
+                placeholder="Your demo message"
+                required=""
+              ></textarea>
+            </div>
+            <button class="btn btn-dark" type="submit">Validate demo message ↗</button>
+            <p class="form-message" id="form-message">
+              Form validation completed. No data was sent.
+            </p>
+          </form>
+        </div>
+      </section>
+      <section class="section white-section" id="newsletter">
+        <div class="container contact-layout">
+          <div class="contact-info">
+            <p class="eyebrow">Newsletter</p>
+            <h2>Stay in the loop.</h2>
+            <p>Try our demo newsletter form.</p>
+          </div>
+          <form action="contact.html#newsletter-message" class="contact-form" method="get">
+            <div class="field">
+              <label for="newsletter-email"> Email address </label>
+              <input
+                id="newsletter-email"
+                placeholder="name@example.com"
+                required=""
+                type="email"
+              />
+            </div>
+            <button class="btn btn-dark" type="submit">Subscribe (demo)</button>
+            <p class="form-message" id="newsletter-message">
+              Email validated. No subscription was created.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <!-- საერთო Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="logo footer-logo" href="index.html">
+              <img alt="" src="assets/icons/logo.svg" />
+              POLY
+              <span> TECH </span>
+            </a>
+            <p>Thoughtfully designed technology for your everyday life.</p>
+          </div>
+          <div>
+            <h2 class="footer-title">Explore</h2>
+            <ul class="footer-links">
+              <li>
+                <a href="index.html"> Home </a>
+              </li>
+              <li>
+                <a href="products.html"> Shop </a>
+              </li>
+              <li>
+                <a href="product.html"> Product </a>
+              </li>
+              <li>
+                <a href="about.html"> About </a>
+              </li>
+              <li>
+                <a href="contact.html"> Contact </a>
+              </li>
+              <li>
+                <a href="cart.html"> Cart </a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-title">Contact</h2>
+            <address>
+              <span> Tbilisi, Georgia (concept store) </span>
+              <a href="mailto:hello@polytech.example"> hello@polytech.example </a>
+              <a href="contact.html"> Contact form </a>
+            </address>
+          </div>
+          <div>
+            <h2 class="footer-title">Social platforms</h2>
+            <div class="socials">
+              <a aria-label="Instagram platform" href="https://www.instagram.com/"> IG </a>
+              <a aria-label="YouTube platform" href="https://www.youtube.com/">
+                <img alt="" src="assets/icons/youtube.svg" />
+              </a>
+            </div>
+            <p class="small">Example social links</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span> © 2026 POLY TECH </span>
+          <span> Educational store concept · Demo prices · No real orders </span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
