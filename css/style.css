@@ -1078,3 +1078,14 @@ textarea::placeholder {
     border-color: #68747a;
   }
 }
+
+/* HTML ზომები ადგენს საწყის პროპორციას; CSS კვლავ მართავს რესპონსიულ ზომებს. */
+.hero-product > img,
+.category-card img,
+.product-picture img,
+.offer img,
+.detail-image img,
+.about-visual img,
+.cart-item img {
+  height: auto;
+}
