@@ -1,0 +1,391 @@
+/* Header — ლოგო, ნავიგაცია და CTA Flexbox-ით */
+.site-header {
+  position: relative;
+  z-index: 5;
+  margin: var(--space-field) auto;
+  width: min(100% - 1.6rem, 1440px);
+}
+.header-inner {
+  background: var(--color-surface);
+  border: 1px solid var(--color-header-border);
+  border-radius: var(--radius-pill);
+  min-height: 4rem;
+  padding: var(--space-sm) var(--space-header-inline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-button-inline);
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-logo-gap);
+  font-family: var(--heading);
+  font-weight: 600;
+  font-size: 1.65rem;
+  letter-spacing: -0.075em;
+  flex-shrink: 0;
+}
+.logo img {
+  width: 1.65rem;
+  height: 1.65rem;
+}
+.logo:hover {
+  opacity: 0.72;
+}
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: clamp(var(--space-tag-inline), 1.7vw, var(--space-nav-max));
+  align-items: center;
+}
+.nav-list a {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: var(--space-nav-block) var(--space-nav-inline);
+  white-space: nowrap;
+}
+.nav-list a:hover,
+.nav-list a[aria-current='page'] {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.menu-toggle,
+.menu-label {
+  display: none;
+}
+
+/* საერთო ღილაკები */
+.btn {
+  display: inline-flex;
+  gap: var(--space-sm);
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-transparent);
+  border-radius: var(--radius-pill);
+  padding: var(--space-button-block) var(--space-button-inline);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  line-height: 1.4;
+}
+.btn-dark {
+  color: var(--color-surface);
+  background: var(--color-text);
+  &:hover {
+    background: var(--color-button-hover);
+    transform: translateY(-2px);
+  }
+}
+.btn-light {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+.btn-light:hover {
+  background: var(--color-primary);
+  transform: translateY(-2px);
+}
+.btn-outline {
+  border-color: var(--color-text);
+  color: var(--color-text);
+}
+.btn-outline:hover {
+  background: var(--color-text);
+  color: var(--color-surface);
+}
+.arrow {
+  width: 1.65rem;
+  height: 1.65rem;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-round);
+  background: var(--color-text);
+  color: var(--color-surface);
+  font-size: 1rem;
+}
+.text-link {
+  display: inline-block;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.text-link:hover {
+  color: var(--color-link-hover);
+}
+
+/* ორსვეტიანი სექცია — სურათი და ტექსტი */
+.split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: clamp(var(--space-xl), 5vw, var(--space-4xl));
+}
+.split > * {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+.split-visual {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+.split-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-header-inline);
+}
+.split-copy p {
+  color: var(--color-muted);
+}
+.white-section {
+  background: var(--color-surface);
+}
+.dark-section {
+  background: var(--color-text);
+  color: var(--color-surface);
+}
+.dark-section p {
+  color: var(--color-on-dark-muted);
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr));
+  gap: var(--space-md);
+}
+.story-card {
+  padding: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-field);
+}
+.story-card .eyebrow {
+  color: var(--color-muted);
+}
+.story-card p {
+  color: var(--color-muted);
+}
+
+/* შიდა გვერდების სათაური */
+.page-hero {
+  background:
+    linear-gradient(var(--color-hero-overlay), var(--color-hero-overlay)),
+    var(--color-page-hero-bg) url('../assets/images/liquid.svg') center/cover no-repeat;
+  color: var(--color-surface);
+  padding: var(--space-3xl) 0;
+  margin-top: calc(-1 * var(--space-header-overlap));
+  padding-top: var(--space-hero-desktop);
+}
+.page-hero .container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-button-inline);
+}
+.page-hero h1 {
+  font-size: clamp(2.4rem, 6vw, 5rem);
+  max-width: 20ch;
+  overflow-wrap: break-word;
+}
+.page-hero p {
+  color: var(--color-page-hero-text);
+}
+.price {
+  font: 500 3rem var(--heading);
+  letter-spacing: -0.05em;
+}
+.price small {
+  font:
+    400 0.85rem 'Inter',
+    Arial,
+    sans-serif;
+  letter-spacing: 0;
+}
+.note {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  margin-top: var(--space-button-inline);
+}
+
+/* საკონტაქტო ფორმა — Flexbox + Grid */
+.contact-layout {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: var(--space-xl);
+}
+.contact-info {
+  flex: 1 1 270px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-button-inline);
+}
+.contact-form {
+  flex: 2 1 400px;
+  min-width: 0;
+  background: var(--color-surface);
+  padding: clamp(var(--space-md), 3vw, var(--space-xl));
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  display: grid;
+  gap: var(--space-button-inline);
+}
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: var(--space-md);
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  min-width: 0;
+}
+.field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  background: var(--color-field-bg);
+  border: 1px solid var(--color-field-border);
+  border-radius: var(--radius-field);
+  padding: var(--space-field);
+  color: var(--color-text);
+}
+.field textarea {
+  resize: vertical;
+  min-height: 8rem;
+}
+.field input:user-invalid,
+.field textarea:user-invalid {
+  border-color: var(--color-error);
+}
+.field input:user-valid,
+.field textarea:user-valid {
+  border-color: var(--color-success);
+}
+.contact-form .btn {
+  justify-self: start;
+}
+.form-message {
+  display: none;
+  padding: var(--space-md);
+  border: 1px solid var(--color-success);
+  border-radius: var(--radius-message);
+  background: var(--color-success-bg);
+}
+.form-message:target {
+  display: block;
+}
+address {
+  font-style: normal;
+}
+.contact-info address {
+  display: grid;
+  gap: var(--space-xs);
+  overflow-wrap: anywhere;
+}
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Footer — ბმულები, კონტაქტი და სოციალური ქსელები */
+.site-footer {
+  padding: var(--space-2xl) 0 var(--space-hero-copy);
+  background: var(--color-text);
+  color: var(--color-surface);
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-footer-gap);
+}
+.footer-top > div {
+  flex: 1 1 175px;
+  min-width: 0;
+}
+.footer-brand p {
+  color: var(--color-footer-text);
+  font-size: 0.88rem;
+  margin-top: var(--space-field);
+}
+.footer-logo img {
+  filter: invert(1);
+}
+.footer-title {
+  font:
+    600 0.8rem 'Inter',
+    Arial,
+    sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-md);
+}
+.footer-links {
+  display: grid;
+  gap: var(--space-logo-gap);
+  list-style: none;
+  font-size: 0.9rem;
+  color: var(--color-footer-text);
+}
+.footer-links a:hover,
+.site-footer address a:hover {
+  color: var(--color-surface);
+  text-decoration: underline;
+}
+.site-footer address {
+  display: grid;
+  gap: var(--space-xs);
+  color: var(--color-footer-text);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+.socials {
+  display: flex;
+  gap: var(--space-sm);
+}
+.socials a {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--color-social-border);
+  border-radius: var(--radius-round);
+  display: grid;
+  place-items: center;
+}
+.socials a:hover {
+  background: var(--color-social-hover);
+  transform: translateY(-2px);
+}
+.socials img {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+.footer-bottom {
+  margin-top: var(--space-footer-gap);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-footer-border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  color: var(--color-footer-text);
+  font-size: 0.78rem;
+}
+.cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-xl);
+}
+.cta h2 {
+  max-width: 16ch;
+}

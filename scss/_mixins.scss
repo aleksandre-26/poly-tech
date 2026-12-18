@@ -1,0 +1,12 @@
+// განმეორებადი CSS Grid და hover ეფექტი.
+@mixin grid-columns($count) {
+  grid-template-columns: repeat($count, minmax(0, 1fr));
+}
+
+@mixin lift($distance: -4px) {
+  transform: translateY($distance);
+}
+
+@mixin mobile-grid {
+  grid-template-columns: minmax(0, 1fr);
+}

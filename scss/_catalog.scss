@@ -1,0 +1,319 @@
+@use "mixins" as m;
+
+/* პროდუქციის კატეგორიები — ოთხი სვეტი Grid-ით */
+.category-grid,
+.product-grid {
+  display: grid;
+  @include m.grid-columns(4);
+  gap: var(--space-md);
+}
+.category-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  border: 1px solid var(--color-category-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  img {
+    width: 100%;
+    aspect-ratio: 5/4;
+    object-fit: contain;
+    padding: var(--space-sm);
+  }
+}
+.category-card > span {
+  background: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-category-block) var(--space-md);
+  font-weight: 600;
+}
+.category-card:hover {
+  @include m.lift;
+}
+.category-card:hover > span {
+  background: var(--color-primary);
+}
+
+/* პროდუქტების ბარათები */
+.product-card {
+  min-width: 0;
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  padding: var(--space-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-card-gap);
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s;
+  &:hover {
+    @include m.lift;
+    box-shadow: 0 10px 24px var(--color-card-shadow);
+  }
+}
+.product-picture {
+  position: relative;
+  background: var(--color-surface);
+  border: 1px solid var(--color-image-border);
+  border-radius: var(--radius-image);
+  display: block;
+  overflow: hidden;
+  img {
+    width: 100%;
+    aspect-ratio: 5/4;
+    object-fit: contain;
+    padding: var(--space-card-gap);
+    transition: transform 0.3s;
+  }
+  &:hover img {
+    transform: scale(1.05);
+  }
+}
+.product-tag {
+  position: absolute;
+  top: 0.7rem;
+  left: 0.7rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3xs) var(--space-tag-inline);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  padding: var(--space-3xs) var(--space-xs) var(--space-xs);
+  flex: 1;
+}
+.small {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+.site-footer .small {
+  color: var(--color-footer-text);
+  margin-top: var(--space-sm);
+}
+.product-info h3 a:hover {
+  text-decoration: underline;
+}
+.product-bottom {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2xs);
+}
+.round-link {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.6rem;
+  height: 2.6rem;
+  background: var(--color-text);
+  color: var(--color-surface);
+  border-radius: var(--radius-round);
+  &:hover {
+    background: var(--color-button-hover);
+    transform: translateY(-2px);
+  }
+}
+
+/* სარეკლამო ბანერი */
+.offer {
+  background:
+    linear-gradient(var(--color-hero-overlay), var(--color-hero-overlay)),
+    var(--color-offer-bg) url('../assets/images/liquid.svg') center/cover no-repeat;
+  border-radius: var(--radius-lg);
+  color: var(--color-surface);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: clamp(var(--space-hero-copy), 5vw, var(--space-3xl));
+}
+.offer-copy {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+.offer img {
+  flex: 1 1 260px;
+  width: min(100%, 420px);
+  max-width: 420px;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: var(--color-surface);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+}
+.offer p {
+  color: var(--color-offer-text);
+}
+
+/* კატალოგი და პროდუქტის დეტალები */
+.category-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-2xl);
+}
+.catalog-group {
+  margin-bottom: var(--space-2xl);
+  scroll-margin-top: var(--space-lg);
+}
+.catalog-group .product-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  max-width: 730px;
+}
+.detail-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xl);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: clamp(var(--space-md), 3vw, var(--space-xl));
+  margin: var(--space-lg) 0;
+  scroll-margin-top: var(--space-md);
+}
+.detail-panel > * {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+.detail-image,
+.about-visual {
+  background: var(--color-surface);
+  border: 1px solid var(--color-image-border);
+  border-radius: var(--radius-sm);
+}
+.detail-image img,
+.about-visual img {
+  width: 100%;
+  padding: var(--space-md);
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+.detail-panel h2 {
+  font-size: clamp(2rem, 4vw, 3.3rem);
+}
+.spec-list {
+  width: 100%;
+  list-style: none;
+}
+.spec-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--color-spec-border);
+  font-size: 0.9rem;
+}
+
+/* სტატიკური კალათა: URL-ის #id ირჩევს პროდუქტს */
+.cart-panel {
+  display: none;
+  margin-top: var(--space-lg);
+}
+.cart-panel:target,
+.default-cart {
+  display: block;
+}
+.cart-panel:target ~ .default-cart {
+  display: none;
+}
+.cart-layout {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+.cart-item {
+  flex: 2 1 440px;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-md);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+.cart-item img {
+  width: 120px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: var(--color-surface);
+  border: 1px solid var(--color-image-border);
+  border-radius: var(--radius-image-sm);
+}
+.cart-item > div {
+  flex: 1 1 140px;
+}
+.cart-item h2,
+.order-summary h2 {
+  font-size: 1.5rem;
+}
+.cart-item > strong {
+  margin-left: auto;
+}
+.order-summary {
+  flex: 1 1 260px;
+  min-width: 0;
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+.order-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-xs);
+}
+.order-summary .total {
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-summary-border);
+  font-weight: 700;
+}
+
+/* მთავარი გვერდის გამოწერის ფორმა */
+.newsletter-inline {
+  flex: 1 1 320px;
+  max-width: 480px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+.newsletter-inline label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.newsletter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+.newsletter-row input {
+  flex: 1 1 180px;
+  width: 100%;
+  min-width: 0;
+  padding: var(--space-button-block) var(--space-md);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+.newsletter-inline .small {
+  color: var(--color-on-dark-muted);
+}

@@ -1,3 +1,4 @@
+/* Browser-ready CSS; source: scss/style.scss. */
 /* ლექცია 13 — CSS ცვლადები: ფერები, დაშორებები და მომრგვალება */
 :root {
   /* ფერები — არსებული დიზაინის პალიტრა */
@@ -1212,6 +1213,22 @@ textarea::placeholder {
 }
 @media (max-width: 767px) {
   .related-products .product-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ახალი აქსესუარების კატალოგი — ოთხი / ორი / ერთი სვეტი. */
+#accessories .product-grid {
+  max-width: none;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 900px) {
+  #accessories .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  #accessories .product-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }

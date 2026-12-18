@@ -1,0 +1,95 @@
+@use "sass:meta";
+@use "variables" as *;
+
+/* ლექცია 13 — CSS ცვლადები: ფერები, დაშორებები და მომრგვალება */
+:root {
+  /* ფერები — არსებული დიზაინის პალიტრა */
+  --color-primary: #{$color-primary};
+  --color-bg: #{$color-bg};
+  --color-text: #{$color-text};
+  --color-surface: #{$color-surface};
+  --color-muted: #{$color-muted};
+  --color-border: #{$color-border};
+  --color-focus: #{$color-focus};
+  --color-header-border: #{$color-header-border};
+  --color-button-hover: #{$color-button-hover};
+  --color-link-hover: #{$color-link-hover};
+  --color-on-dark-muted: #{$color-on-dark-muted};
+  --color-hero-overlay: #{$color-hero-overlay};
+  --color-page-hero-bg: #{$color-page-hero-bg};
+  --color-page-hero-text: #{$color-page-hero-text};
+  --color-field-bg: #{$color-field-bg};
+  --color-field-border: #{$color-field-border};
+  --color-error: #{$color-error};
+  --color-success: #{$color-success};
+  --color-success-bg: #{$color-success-bg};
+  --color-footer-text: #{$color-footer-text};
+  --color-social-border: #{$color-social-border};
+  --color-social-hover: #{$color-social-hover};
+  --color-footer-border: #{$color-footer-border};
+  --color-hero-bg: #{$color-hero-bg};
+  --color-hero-text: #{$color-hero-text};
+  --color-image-shadow: #{$color-image-shadow};
+  --color-benefit-text: #{$color-benefit-text};
+  --color-category-border: #{$color-category-border};
+  --color-card-border: #{$color-card-border};
+  --color-card-shadow: #{$color-card-shadow};
+  --color-image-border: #{$color-image-border};
+  --color-offer-bg: #{$color-offer-bg};
+  --color-offer-text: #{$color-offer-text};
+  --color-spec-border: #{$color-spec-border};
+  --color-summary-border: #{$color-summary-border};
+  --color-nav-border: #{$color-nav-border};
+  --color-placeholder: #{$color-placeholder};
+  --color-menu-border: #{$color-menu-border};
+  --color-transparent: #{$color-transparent};
+
+  /* დაშორებები — არსებული ზომები */
+  --space-nav-inline: #{$space-nav-inline};
+  --space-3xs: #{$space-3xs};
+  --space-nav-block: #{$space-nav-block};
+  --space-2xs: #{$space-2xs};
+  --space-logo-gap: #{$space-logo-gap};
+  --space-xs: #{$space-xs};
+  --space-sm: #{$space-sm};
+  --space-tag-inline: #{$space-tag-inline};
+  --space-card-gap: #{$space-card-gap};
+  --space-button-block: #{$space-button-block};
+  --space-field: #{$space-field};
+  --space-label-block: #{$space-label-block};
+  --space-category-block: #{$space-category-block};
+  --space-md: #{$space-md};
+  --space-button-inline: #{$space-button-inline};
+  --space-header-inline: #{$space-header-inline};
+  --space-hero-copy: #{$space-hero-copy};
+  --space-lg: #{$space-lg};
+  --space-benefit-inline: #{$space-benefit-inline};
+  --space-nav-max: #{$space-nav-max};
+  --space-xl: #{$space-xl};
+  --space-heading-bottom: #{$space-heading-bottom};
+  --space-footer-gap: #{$space-footer-gap};
+  --space-2xl: #{$space-2xl};
+  --space-3xl: #{$space-3xl};
+  --space-4xl: #{$space-4xl};
+  --space-section-max: #{$space-section-max};
+  --space-hero-mobile: #{$space-hero-mobile};
+  --space-page-mobile: #{$space-page-mobile};
+  --space-hero-desktop: #{$space-hero-desktop};
+  --space-header-overlap: #{$space-header-overlap};
+
+  /* მომრგვალება */
+  --radius-field: #{$radius-field};
+  --radius-message: #{$radius-message};
+  --radius-image-sm: #{$radius-image-sm};
+  --radius-image: #{$radius-image};
+  --radius-sm: #{$radius-sm};
+  --radius-offer-mobile: #{$radius-offer-mobile};
+  --radius-md: #{$radius-md};
+  --radius-header-mobile: #{$radius-header-mobile};
+  --radius-lg: #{$radius-lg};
+  --radius-pill: #{$radius-pill};
+  --radius-round: #{$radius-round};
+
+  --heading: #{meta.inspect($heading)};
+}
+
